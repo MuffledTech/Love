@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>For You ❤️</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="center">
+
+    <!-- Floating Hearts -->
+    <div class="hearts"></div>
+
+    <!-- Card -->
+    <div class="card fancy">
+        <h1 class="hero-title">Hey My Love 🌷</h1>
+        <p class="hero-text">This is for you!
+            This is not just a website…<br>It’s a piece of my heart 💖</p>
+        <button onclick="goNext()">Begin Our Story ✨</button>
+    </div>
+
+    <!-- Background music -->
+    <audio id="bgMusic" loop autoplay>
+        <source src="assets/music1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script>
+        function goNext() { window.location.href = 'letter.html'; }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Letter 💌</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="center">
+
+    <div class="letter-card">
+        <!--<div class="legend">
+            <img src="assets/images/weee.gif" alt="cute">
+        </div>
+        -->
+
+        <h2 class="section-title">A Little Letter For You 💗</h2>
+
+        <!-- GIF Placeholder -->
+        <img src="assets/images/bunga.gif" class="letter-gif" alt="cute gif">
+
+        <p id="typeText"></p>
+
+        <a href="memories.html" class="next">Our Memories 🖼️</a>
+    </div>
+
+    <script>
+        const text = `Hey my love 🥺💖
+
+I don’t know when it started… but somehow, you became my safe place 🌷
+Your smile? My favorite thing ever ✨, your eyes, oh how I always look at them.
+Your laugh? Music to my ears 🎶. Every little thing about you.
+
+This website is small, but my feelings for you are endless ♾️💗`;
+
+        let i = 0;
+        function typeWriter() {
+            if (i < text.length) {
+                document.getElementById('typeText').innerHTML += text.charAt(i);
+                i++; setTimeout(typeWriter, 45);
+            }
+        }
+        typeWriter();
+    </script>
+
+</body>
+
+</html>
